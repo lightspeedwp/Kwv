@@ -19,11 +19,11 @@ import { Link } from 'react-router';
 import { motion } from 'motion/react';
 import { ArrowLeft, Copy, Check, Download, Search, ChevronRight } from 'lucide-react';
 import { products } from '../../data/products';
-import { newsPosts } from '../../data/newsPosts';
+import { NEWS_POSTS } from '../../data/newsPosts';
 import { FAQ_CATEGORIES } from '../../data/faqData';
 import { SHOP_FAQ } from '../../data/shop-faq';
 import { farmStory } from '../../data/farmStory';
-import { shopBrands } from '../../data/shopBrands';
+import { SHOP_BRANDS_DATA } from '../../data/shopBrands';
 import { jobs } from '../../data/jobs';
 
 interface DataFile {
@@ -46,7 +46,7 @@ const dataFiles: DataFile[] = [
     id: 'news',
     name: 'News Posts',
     description: '12 blog posts and farm updates',
-    data: newsPosts,
+    data: NEWS_POSTS,
     icon: '📰',
   },
   {
@@ -74,7 +74,7 @@ const dataFiles: DataFile[] = [
     id: 'brands',
     name: 'Shop Brands',
     description: 'Brand portfolio data',
-    data: shopBrands,
+    data: SHOP_BRANDS_DATA,
     icon: '🏷️',
   },
   {
